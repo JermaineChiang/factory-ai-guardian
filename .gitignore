@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Generated model files
+*.joblib
+*.pkl
+
+# Generated reports
+results/
+output/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
